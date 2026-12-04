@@ -1,0 +1,18 @@
+*{
+    margin: 100;
+    padding: 0;
+    background-color: lightblue;
+}
+body{
+    background-color:lightyellow;
+}
+
+
+img{
+    border-radius: 30%;
+    position: relative;
+    left: 50%;
+    nav-up:"60%";
+    padding: 5%;
+}
+
